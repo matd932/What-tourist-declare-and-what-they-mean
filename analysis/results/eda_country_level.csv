@@ -1,0 +1,6 @@
+test,statistic,value,permutation_p
+country means: response style vs S,Spearman rho (27 countries),0.8424908424908425,0.0
+country means: response style vs q5.4,Spearman rho (27 countries),0.8394383394383393,0.0
+country means: response style 2016 vs 2021,Spearman rho (27 countries),0.047619047619047616,0.8083
+people within countries: response style vs q5.4,Pearson r,0.28429122786056565,
+people within countries: response style vs S,Pearson r,0.4182858796160695,

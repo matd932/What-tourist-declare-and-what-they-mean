@@ -1,0 +1,6 @@
+model,mae
+"demographics, linear",2.4947806940832047
+"demographics + response style, linear",2.0109803199437364
+"64 variables, linear",1.944359587558467
+"demographics, XGBoost",2.4929530316495865
+"64 variables, XGBoost",2.007616012909273

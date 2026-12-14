@@ -1,0 +1,15 @@
+# Packages for the scripts and notebooks in analysis/ (`make all` uses ../requirements.txt).
+# The notebooks ran with Python 3.11, the scripts with Python 3.13;
+# scikit-learn and xgboost are the same versions in both.
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.5.2
+xgboost==3.2.0
+statsmodels==0.14.6
+matplotlib==3.10.8
+geopandas==1.1.3
+libpysal==4.14.1
+esda==2.7.0
+pyreadstat==1.3.4
+joblib==1.5.3

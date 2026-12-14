@@ -1,0 +1,23 @@
+target,statistic,value
+q5.4,share of yes,0.3963274076968158
+S,mean,3.505919124829068
+S,sd,2.886942082365785
+S,share with S = 0,0.1749169759718695
+S,share with S = 1,0.1401836296151592
+S,share with S = 2,0.14541902715374097
+S,share with S = 3,0.12963469427622581
+S,share with S = 4,0.06278570033209611
+S,share with S = 5,0.06278570033209611
+S,share with S = 6,0.07036530572377417
+S,share with S = 7,0.07649931627270952
+S,share with S = 8,0.07345184606368431
+S,share with S = 9,0.06395780425864427
+q5.1,share of yes (Q5 option),0.3433092400859543
+q5.2,share of yes (Q5 option),0.3140066419222504
+q5.3,share of yes (Q5 option),0.4511818714592694
+q5.4,share of yes (Q5 option),0.3963274076968158
+q5.5,share of yes (Q5 option),0.3236960343817152
+q5.6,share of yes (Q5 option),0.5403789802695839
+q5.7,share of yes (Q5 option),0.332682164485251
+q5.8,share of yes (Q5 option),0.48376636061730804
+q5.9,share of yes (Q5 option),0.3205704239109201

@@ -1,0 +1,11 @@
+,target,model,spread_of_country_means
+0,q5.4,observed,0.5170280222414053
+1,q5.4,"demographics, linear",0.058616156529951835
+2,q5.4,"demographics + response style, linear",0.2474451818222132
+3,q5.4,"64 variables, linear",0.26319979378437747
+4,q5.4,"64 variables, XGBoost",0.19063121732005267
+0,S,observed,4.647493018801251
+1,S,"demographics, linear",0.46052568264071203
+2,S,"demographics + response style, linear",1.9877909328122358
+3,S,"64 variables, linear",1.9955702343772561
+4,S,"64 variables, XGBoost",1.6690874397274538

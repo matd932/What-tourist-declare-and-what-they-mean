@@ -1,0 +1,12 @@
+# Lint and format settings of the analysis package (`ruff check .` and `ruff format .` from this folder).
+# They extend the repository settings with a longer line, because the docstrings explain each choice in
+# full sentences, and with docstring (D), bug (B) and modern-syntax (UP) checks.
+extend = "../pyproject.toml"
+line-length = 110
+extend-exclude = ["archive"]  # old scripts kept unchanged
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "D"]
+# Docstrings: summary on the first line, free text below it; __init__ is described in the class docstring.
+ignore = ["D105", "D107", "D203", "D205", "D213", "D400", "D401", "D413", "D415"]
+

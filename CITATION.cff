@@ -1,0 +1,21 @@
+# How to cite this work.
+# Format reference: https://citation-file-format.github.io
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Who travels sustainably? An out-of-country baseline on Eurobarometer 499 (R&MD portfolio)"
+authors:
+  - family-names: "Dalla Villa"
+    given-names: "Matteo"
+    affiliation: "Tilburg University"
+repository-code: "https://gitlab.uvt.nl/capstone/2026-fall/u203412"
+version: "1.0.0"
+date-released: 2026-10-13
+license: GPL-3.0
+references:
+  - type: data
+    title: "Flash Eurobarometer 499 (ZA7807), version 1.0.0"
+    authors:
+      - name: "European Commission"
+    publisher:
+      name: "GESIS Data Archive, Cologne"
+    doi: "10.4232/1.13878"

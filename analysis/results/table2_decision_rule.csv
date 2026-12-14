@@ -1,0 +1,9 @@
+target,comparison,mean_gain,folds_improved,wilcoxon_p,passes
+q5.4,"demographics, linear -> 64 variables, XGBoost",0.14028731273181375,10,0.001953125,True
+q5.4,"demographics, linear -> demographics + tick level, linear",0.133016687931219,10,0.001953125,True
+q5.4,"demographics + tick level, linear -> 64 variables, XGBoost",0.007270624800594716,7,0.064453125,False
+q5.4,"64 variables, XGBoost -> 64 variables, linear",0.005940250060800678,10,0.001953125,False
+S,"demographics, linear -> 64 variables, XGBoost",0.26771310910657764,10,0.001953125,True
+S,"demographics, linear -> demographics + tick level, linear",0.2462365134010409,10,0.001953125,True
+S,"demographics + tick level, linear -> 64 variables, XGBoost",0.021476595705536717,8,0.083984375,False
+S,"64 variables, XGBoost -> 64 variables, linear",0.014752852968329067,10,0.001953125,False
