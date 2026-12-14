@@ -1,37 +1,48 @@
-# Predicting sustainable travel attitudes in countries a model has never seen
+# How people answer, not what they mean
+
+**Predicting sustainable travel attitudes in countries a model has never seen, and finding that a survey
+records how people tick boxes as much as what they intend.**
 
 MSc thesis, Data Science and Society, Tilburg University (2026). Author: Matteo Dalla Villa.
+Slides: [`docs/Thesis_presentation_MatteoDallaVilla.pdf`](docs/Thesis_presentation_MatteoDallaVilla.pdf) ·
+Report: [`docs/Technical_Report_MatteoDallaVilla.pdf`](docs/Technical_Report_MatteoDallaVilla.pdf)
 
-Can the willingness to travel more sustainably be predicted for respondents of countries a model has
-never seen, and what drives the prediction?
+## The story
 
-## Data and design
+**The problem.** Overtourism puts too many people in too few places. Targeting policy needs to know
+which Europeans are willing to change how they travel, before they choose where to go.
 
-- **Flash Eurobarometer 499 (2021)**, GESIS ZA7807: 25,595 respondents, 27 EU countries, 64 predictors.
-- **Two targets.** q5.4 is a yes/no item, scored with AUC. S is the number of the nine Q5 options ticked
-  (0–9), scored with out-of-sample R².
-- **Out of country.** Ten folds of whole countries, so a model is always scored on countries it never saw.
-- **Decision rule, fixed in advance.** A model counts as better only if its mean gain is at least 0.02 and an
-  exact Wilcoxon test over the ten folds gives p < 0.05.
+**The question.** Flash Eurobarometer 499 asked 25,595 people in 27 countries whether they would change
+their travel habits to be more sustainable. Can their answers be predicted for a country the model has
+**never seen**, and what drives the prediction?
 
-## Methods
+**What happened.**
 
-- **Models.** Logistic and linear regression, compared with XGBoost under nested hyperparameter tuning
-  (32 settings, chosen inside the training countries only).
-- **Checks.**
-  - Linearity: splines, decile dummies and XGBoost on the response style.
-  - Permutation importance, against a noise baseline and over 20 seeds.
-  - Bias-variance decomposition and learning curves.
-  - Error analysis by country and by demographic group.
-  - Robustness to five other country-to-fold maps and to a random split of people.
+1. A model trained on 64 survey variables predicts unseen countries moderately: AUC 0.70, R² 0.29.
+   A tree model (XGBoost) does no better than a linear one.
+2. The top variable is friends' advice. But people who tick friends' advice tick many other boxes too.
+3. Count the boxes a person ticks in the other questions: their **response style**. This one count, plus
+   six demographics, does almost the work of all 64 variables (AUC 0.686 vs 0.699).
+4. Once the response style is known, friends' advice adds only 0.006 AUC. Country differences shrink too:
+   the country explains 20% of the variance in options ticked, and 11% once the response style is removed.
 
-## Findings
+**What it means.** For a policy maker, a tick can be a real intention or a habit of ticking. Part of what
+looks like an attitude, or a difference between countries, is **how people answer the survey**. Better
+predictions need better survey design, not more complex models.
 
-- Out-of-country AUC is 0.69 and R² is 0.29. XGBoost adds nothing over the linear models.
-- The model is limited by bias, not variance: variance is under 2% of the error.
-- Most of the signal is a **response style**: how many boxes a person ticks in the other questions
-  (Cronbach's α 0.56). Beyond it, the 64 variables add little.
-- Country rankings are recovered (ρ 0.85), but predicted country levels are pulled towards the EU mean.
+## How it was tested
+
+- **Out of country.** Ten folds of whole countries: every score comes from countries the model never saw.
+- **Two targets.** q5.4 ("travel to less visited destinations", yes/no, AUC) and S, the number of the nine
+  sustainable options ticked (0–9, out-of-sample R²).
+- **Decision rule, fixed in advance.** A gain counts only if it is at least 0.02 and consistent across folds
+  (exact Wilcoxon p < 0.05).
+- **Models.** Logistic and linear regression against XGBoost with nested tuning (32 settings, chosen inside
+  the training countries only).
+- **Checks.** Linearity (splines, decile dummies), permutation importance against a noise column over
+  20 seeds, bias-variance decomposition and learning curves (the model is bias-limited: variance is under
+  2% of the error), error analysis by country and group (country order right, ρ 0.85, levels pulled to the
+  EU mean), and robustness to five other country-to-fold maps.
 
 ## Repository
 

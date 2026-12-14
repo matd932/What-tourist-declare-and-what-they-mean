@@ -2,14 +2,14 @@
 # Format reference: https://citation-file-format.github.io
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Who travels sustainably? An out-of-country baseline on Eurobarometer 499 (R&MD portfolio)"
+title: "How people answer, not what they mean: a response style predicts sustainable-travel attitudes as well as 64 survey questions (MSc thesis)"
 authors:
   - family-names: "Dalla Villa"
     given-names: "Matteo"
     affiliation: "Tilburg University"
-repository-code: "https://gitlab.uvt.nl/capstone/2026-fall/u203412"
+repository-code: "https://github.com/matd932/Real-attitude-or-a-response-style-"
 version: "1.0.0"
-date-released: 2026-10-13
+date-released: 2026-12-14
 license: GPL-3.0
 references:
   - type: data
